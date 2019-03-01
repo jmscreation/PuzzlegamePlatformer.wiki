@@ -9,13 +9,13 @@ This program is designed as a test game to explore the capabilities of my SFML E
 
 Game controls:
 
-  Arrow keys
+# Arrow keys
 * Up - Jump
 * Left - Move left
 * Right - Move Right
 * Down - Gravity Rotation
 
-  Other
+# Other
 * Tab - Slow Motion
 * Escape - Exit
 * F4 - Fullscreen
